@@ -10,12 +10,6 @@ router = APIRouter(prefix="/apply", tags=["Apply"])
 @router.get("/{job_id}", response_model=PublicApplyResponse)
 def public_apply(job_id: int, db: Session = Depends(get_db)):
     print(job_id)
-    jobs = db.query(Job).all()
-    jobs = db.query(Job).all()
-
-    for j in jobs:
-        print(j.status)
-    #job = db.query(Job).filter(Job.id == job_id, Job.status == JobStatus.open).first()
     job = db.query(Job).filter(Job.id == job_id, Job.status == JobStatus.open).first()
     if not job:
         raise HTTPException(status_code=404, detail="Job not found or not open for applications")
