@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pdfplumber
+arq
+python-dotenv
+spacy
+google-genai
+pgvector
+langchain-google-genai
+passlib[bcrypt]
+python-jose
