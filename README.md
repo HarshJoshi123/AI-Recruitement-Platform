@@ -1,0 +1,1 @@
+Recruiter-first AI recruitment platform — FastAPI + Next.js. Automates resume screening, AI-driven multi-turn interviews, and candidate matching via LLM scoring + RAG-based candidate search, with PII-redacted resumes to reduce bias in AI evaluation.
